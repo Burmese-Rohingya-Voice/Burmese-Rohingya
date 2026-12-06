@@ -14,7 +14,7 @@ Freelance Burmese, Rohingya, Hindi voice recording provider, interpreter and AI 
 
 ### About this repository
 
-This repository is the home of **Habi Ba (Su Su Maa)**, a freelance Medical Interpreter, Translator and AI Voice, Data & Language Specialist. It brings together information about my interpreting, translation, voice recording and data annotation work for Burmese and Rohingya, two languages that are still under-represented in language technology.
+This repository is the home of **Nosur U...**, a freelance Medical Interpreter, Translator and AI Voice, Data & Language Specialist. It brings together information about my interpreting, translation, voice recording and data annotation work for Burmese and Rohingya, two languages that are still under-represented in language technology.
 
 It is meant for:
 
@@ -97,14 +97,10 @@ I support Rohingya and Burmese communities through translation, children’s edu
 ### Contact
 
 - **Email:** [bhabi3352@gmail.com](mailto:bhabi3352@gmail.com)
-- **LinkedIn:** [linkedin.com/in/habi-ba-0666a2448](https://linkedin.com/in/habi-ba-0666a2448)
 - **Website:** [burmese-rohingya-voice.github.io](https://burmese-rohingya-voice.github.io)
 - **GitHub:** [github.com/Burmese-Rohingya-Voice](https://github.com/Burmese-Rohingya-Voice)
 - **ROCRN:** [sites.google.com/view/rocrn-org](https://sites.google.com/view/rocrn-org)
-- **Location:** India
-
 ---
-
 ## မြန်မာ
 
 ### ဤ Repository အကြောင်း
@@ -192,8 +188,6 @@ I support Rohingya and Burmese communities through translation, children’s edu
 ### ဆက်သွယ်ရန်
 
 - **အီးမေးလ်:** [bhabi3352@gmail.com](mailto:bhabi3352@gmail.com)
-- **LinkedIn:** [linkedin.com/in/habi-ba-0666a2448](https://linkedin.com/in/habi-ba-0666a2448)
 - **ဝက်ဘ်ဆိုက်:** [burmese-rohingya-voice.github.io](https://burmese-rohingya-voice.github.io)
 - **GitHub:** [github.com/Burmese-Rohingya-Voice](https://github.com/Burmese-Rohingya-Voice)
 - **ROCRN:** [sites.google.com/view/rocrn-org](https://sites.google.com/view/rocrn-org)
-- **တည်နေရာ:** အိန္ဒိယနိုင်ငံ
